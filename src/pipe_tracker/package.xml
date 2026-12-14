@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>pipe_tracker</name>
+  <version>0.1.0</version>
+  <description>
+    Pipe tracking perception node for the underwater pipeline inspection
+    simulation (Gazebo Harmonic + ROS 2 Humble). Day 1-2 of the Dec 2026 sprint.
+  </description>
+  <maintainer email="abyasa@example.com">Abyasa Pradhipta</maintainer>
+  <license>Apache-2.0</license>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>ros_gz_bridge</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

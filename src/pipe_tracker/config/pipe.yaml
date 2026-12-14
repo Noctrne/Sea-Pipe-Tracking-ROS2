@@ -1,0 +1,13 @@
+pipe_detector:
+  ros__parameters:
+    image_topic: /pipe_tracker/camera/image
+    offset_topic: /pipe/offset
+    visible_topic: /pipe/visible
+    info_topic: /pipe/info
+    debug_topic: /pipe/debug
+    hsv_lower: [3, 80, 70]
+    hsv_upper: [35, 255, 255]
+    min_area_px: 400
+    min_component_area_px: 60
+    min_width_px: 25
+    morph_kernel: 5
