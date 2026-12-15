@@ -24,6 +24,7 @@ setup(
     entry_points={
         'console_scripts': [
             'pipe_detector = pipe_tracker.pipe_detector:main',
+            'pipe_follow = pipe_tracker.pipe_follow:main',
             'save_image = pipe_tracker.save_image:main',
         ],
     },
